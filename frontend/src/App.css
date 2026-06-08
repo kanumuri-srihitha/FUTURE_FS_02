@@ -1,0 +1,148 @@
+ body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 2rem;
+}
+
+h2 {
+  font-size: 1.3rem;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  color: #495057;
+}
+
+/* Horizontal spacing */
+hr {
+  border: 0;
+  height: 1px;
+  background: #dee2e6;
+  margin-bottom: 25px;
+}
+
+/* Submission Form Configuration */
+.lead-form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.lead-form input, .lead-form select {
+  flex: 1;
+  min-width: 160px;
+  padding: 10px 14px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.lead-form input:focus, .lead-form select:focus {
+  border-color: #0d6efd;
+}
+
+.lead-form button {
+  background-color: #0d6efd;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.lead-form button:hover {
+  background-color: #0b5ed7;
+}
+
+/* Workspace Grid Layout */
+.leads-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.leads-table th {
+  background-color: #212529;
+  color: #ffffff;
+  padding: 14px 16px;
+  font-weight: 600;
+  font-size: 14px;
+  text-align: left;
+}
+
+.leads-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #dee2e6;
+  font-size: 14px;
+  vertical-align: middle;
+}
+
+.source-badge {
+  background: #e9ecef;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #495057;
+}
+
+/* Inline Dynamic Status Modifiers */
+.status-select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 500;
+  border: 1px solid #ced4da;
+  outline: none;
+}
+
+/* Quick Notes Component Elements */
+.notes-input {
+  width: 90%;
+  padding: 6px 10px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  background: #fafafa;
+  transition: all 0.2s;
+}
+
+.notes-input:focus {
+  background: #fff;
+  border-color: #0d6efd;
+}
+
+/* System Destruction Element */
+.btn-delete {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-delete:hover {
+  background-color: #bb2d3b;
+}
